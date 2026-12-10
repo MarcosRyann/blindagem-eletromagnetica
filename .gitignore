@@ -1,0 +1,15 @@
+﻿# Ambientes e dependências
+.env
+.venv/
+node_modules/
+__pycache__/
+dist/
+*.db
+
+# Capturas e imagens geradas
+capturas/
+curvas_materiais.png
+captura_tela_cabos.png
+visao_geral_cenarios.png
+visual_cabos.png
+visual_campos.png
