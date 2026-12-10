@@ -41,8 +41,6 @@ class Geometria:
     receptor: tuple[int, int]
     fonte: tuple[int, int]
     gaiola: tuple[int, int, int, int] | None = None
-
-
 def construir_geometria(cenario: str, vao: int, esp: int) -> Geometria:
     parede = np.zeros((NY, NX), dtype=bool)
     cy = NY // 2
@@ -74,8 +72,6 @@ def construir_geometria(cenario: str, vao: int, esp: int) -> Geometria:
         receptor = ((x0 + x1) // 2, cy)
         gaiola = (x0, x1, y0, y1)
     return Geometria(parede, receptor, fonte, gaiola)
-
-
 class SimulacaoFDTD:
     def __init__(self, cenario: str, freq: float, vao: int, parede: str,
                  esp: int, fonte: str, receptor: tuple[int, int] | None = None):
